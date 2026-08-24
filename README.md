@@ -37,4 +37,4 @@ Python programming, data automation, and building interactive web applications.
 ## 📫 Let's Connect!
 I am always open to new analytical challenges, projects, and data-driven discussions.
 
-*   **LinkedIn:** [[My linkedin profile.](https://www.linkedin.com/in/przemys%C5%82aw-niewiem-9995a7392/)]
+*   **LinkedIn:** [[Przemyslaw Niewiem](https://www.linkedin.com/in/przemys%C5%82aw-niewiem-9995a7392/)]
