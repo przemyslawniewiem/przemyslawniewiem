@@ -29,6 +29,8 @@ Advanced time series analysis, volatility modeling, and portfolio optimization i
 ## 🐍 Python & Web Apps
 Python programming, data automation, and building interactive web applications.
 
+*   📂 **[HR-Total-Rewards-Pipeline](https://github.com/przemyslawniewiem/HR-Total-Rewards-Pipeline)**
+    *An automated ETL pipeline for HR Analytics. It features a statistical Z-Score model to detect payroll anomalies and automates salary cost forecasting, exporting results directly to a management-ready Excel dashboard with charts.*
 *   📂 **[workout-analysis-streamlit-dashboard](https://github.com/przemyslawniewiem/workout-analysis-streamlit-dashboard)**
     *An interactive analytical dashboard built with Streamlit to analyze, visualize, and track personal workout data trends.*
 
